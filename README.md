@@ -48,4 +48,8 @@ For a client that includes `recomplauncher.json`, enable **Developer Tools** in 
 
 ## Source and credits
 
-The Windows runtime includes a modified shadPS4 core and project adaptations licensed under GPL-2.0-or-later. The matching source ZIP accompanies the client. Third-party notices and licenses are included in the download. [Project credits](CREDITS.md) · [Windows build instructions](docs/build/BUILD_WINDOWS.md)
+- The Windows runtime uses a modified compatibility core from the [shadPS4 project](https://github.com/shadps4-emu/shadPS4).
+- The recompilation framework uses the executable scanner and C code generator from [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp). Its instruction decoder uses [Zydis](https://github.com/zyantific/zydis) and [Zycore](https://github.com/zyantific/zycore-c).
+- The Windows client supports installation through [RecompLauncher](https://github.com/elripalda/RecompLauncher).
+
+The modified runtime and project adaptations are licensed under GPL-2.0-or-later. For the matching source, select the source ZIP for your Windows build on the [J-Project Re:+ releases page](https://github.com/2ndstatus/JProjectRePlus/releases). The Windows download includes third-party licenses and notices.
