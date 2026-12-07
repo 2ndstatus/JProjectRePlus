@@ -53,3 +53,10 @@ For a client that includes `recomplauncher.json`, enable **Developer Tools** in 
 - The Windows client supports installation through [RecompLauncher](https://github.com/elripalda/RecompLauncher).
 
 The modified runtime and project adaptations are licensed under GPL-2.0-or-later. For the matching source, select the source ZIP for your Windows build on the [J-Project Re:+ releases page](https://github.com/2ndstatus/JProjectRePlus/releases). The Windows download includes third-party licenses and notices.
+
+## License and legal notice
+
+- [Software license](LICENSE) — The modified runtime and project adaptations are licensed under the GNU General Public License, version 2 or later.
+- [Legal notice](LEGAL.md) — J-Project Re:+ is an unofficial fan project. Players supply their own copy of *J-Stars Victory VS+*. The game, characters, and artwork belong to their respective rights holders.
+- [Third-party notices](THIRD-PARTY-NOTICES.txt) — Copyright notices and license terms for libraries and components included in the Windows release.
+
