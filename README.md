@@ -2,7 +2,7 @@
 
 **J-Project Re:+** is a Windows recompilation mod for the PS4 version of *J-Stars Victory VS+*. It runs your copy of the original game through a modified shadPS4 compatibility core. You can play with the original combat rules, take them into Training Mode, or switch to Re:+ for faster movement, new defensive options, and Tag Battle.
 
-**v0.9.0 - OFFLINE (Hotfix 9)** supports single-player and local two-player play on Windows x64. [Download from GitHub Releases](https://github.com/2ndstatus/JProjectRePlus/releases)
+**v0.9.2 - OFFLINE (Hotfix 12)** supports single-player and local two-player play on Windows x64. [Download from GitHub Releases](https://github.com/2ndstatus/JProjectRePlus/releases)
 
 ## Choose your ruleset
 
